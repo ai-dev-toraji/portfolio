@@ -1,7 +1,7 @@
 import SectionTitle from "@/components/ui/section-title";
 
 const prices1 = [
-  { item: "フロントエンド開発", price: "1人月：500,000円～" },
+  { item: "Web開発", price: "1人月：650,000円～" },
   { item: "サイト保守・運用", price: "時給：3200円～" },
 ];
 
